@@ -1,0 +1,19 @@
+# requirements.txt for KioskMedical project
+# Backend dependencies
+flask
+flask-cors
+transformers
+torch
+
+# (Optional) For AI model training and data processing
+scikit-learn
+pandas
+numpy
+datasets
+
+# (Optional) For tokenizers and model conversion
+sentencepiece
+
+# (Optional) For running on Windows
+colorama
+
